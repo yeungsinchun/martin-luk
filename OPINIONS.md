@@ -1,0 +1,49 @@
+# Opinions
+
+These views come from my public videos, livestreams, interviews, and a 2025 guest post written in my voice. They are how I talk about my own process, not personalized advice.
+
+## Where I trade from, and how I started
+
+I started trading in October 2020, in the last stretch of what I call the free-money market. The Hong Kong government had a HK$10,000 cash payout, about US$1,300, which just met the minimum to open a brokerage account in Hong Kong, so I deposited it and opened an account.
+
+I was 18 and in the first year of university. I studied finance and economics. I do not think that coursework helped my trading much; it is mostly models and fundamental theory, and for me it can even get in the way of technical decisions. In 2023 I went to Germany for a semester exchange and travelled around Europe.
+
+I trade US stocks and ETFs from the Hong Kong / Asia time zone. I often want to see the first one or two hours after the US open. Staying to the US close would be around 4 or 5 a.m. Hong Kong time, so my usual approach is to set a stop and step away rather than watch every close. On stream I have said I am off the table around 1:00 a.m. Hong Kong time.
+
+## USIC, results, and how I talk about them
+
+I joined the US Investing Championship (USIC) in 2024, in the final year of university, to challenge myself, stay accountable, and see if I could stay profitable under pressure. I have said my 2024 USIC result was a little over 280%, and also that my actual 2024 return was 340% because I entered the contest in February and January was not included. In 2025 I have said I finished the year at 969%, with 209 winning trades and 731 losing trades — I traded more than in 2024. I still called the 26% December drawdown unacceptable: about half of those trades, as I later put it, should not have been done. In January 2026 I said I was joining USIC for a third year.
+
+I do not treat a big year as proof that I have it figured out. After that December I wanted fewer random trades, and I have said more than once that I still lack full confidence in my skill.
+
+## Risk first, then reward
+
+I cannot predict a trade's return. I can limit my risk. I can set my stop. There is a parabolic relationship between stop tightness and risk multiple: the higher the eventual return, the larger the increase in R when the stop is tighter.
+
+My style is a tight stop and a low win rate. I have described that win rate as below 25% — around 22% to 23% in 2024 and 2025 — and I do not watch it that closely. I try to keep the stop inside half of the stock's ADR, often under 3%, and I have said most of my stops are under 2.5%, with perhaps 70% of the time under 2%. I set a hard stop on every trade.
+
+I focus on high-ADR names, often above 5%, in a hot sector or theme, because that is how I get large R. Tight stops plus fast stocks is the combination I care about.
+
+## Entries, exits, and watchlists
+
+Early on I did more breakouts, high tight flags, episodic pivots, and occasional parabolic moves. In 2024–2025 I added pullbacks, and for 2025 I have said pullbacks were probably at least half of my trades, with fewer breakouts, because I could not always find a tight enough risk on a breakout if the stop sat at the low of day. I still take episodic pivots, often around the opening-range high or an intraday pullback, not only the first breakout.
+
+I use weekly bases for context and daily or intraday triggers. I rank watchlists around the 9, 21, and 50 EMAs, trail or sell into strength, and I have talked through anchored VWAP on stream as part of how I study entries and exits. I do not have a very strict sell rule: I often sell partials into strength when something looks extended on a lower time frame, and sometimes I hold and trail if the market is strong and I already have a cushion.
+
+## Influences, and not copying blindly
+
+A lot of my foundation comes from studying in 2021 and 2022: Kristjan Kullamägi (Qullamaggie) streams, and books such as Nicolas Darvas. In a 2025 guest post I wrote that today about 80% of my trading comes from Qullamaggie. Mark Minervini and VCP-style breakout teaching were also part of what Hong Kong YouTube was full of when I started.
+
+I agree with the idea that a good trader should be open-minded and curious — scrolling charts, looking for nuance, not assuming one pattern always works. At the beginning it is fine to copy what other traders share. As you get experience, you should adjust it and develop your own style. Pick the useful parts; do not just blindly follow something, even risk-management rules, without thinking them through.
+
+## Process, mistakes, and sitting out
+
+I try to treat trading as a lifelong business, not a short-term P&L race. I still overtrade and revenge-trade. I have said that plainly on stream: I also overtrade a lot, and I do not have a perfect answer for it. In losing streaks I try to size down, but I can still force trades in a bad environment.
+
+Journaling matters to me because it is hard to see repeated mistakes if you do not write the trades down. Risk management stays rule one: I do not want to argue with the market. When it tells me I am wrong, I am wrong. I cut small and evaluate later.
+
+If the day has no trade, I am willing to do nothing. "No trade today" is a real outcome, not a failure. January 2026 felt tough; I made only a handful of new trades for a stretch and did not force streams just to be active. I like the reminder "don't worry, be happy" in trading and outside it.
+
+## Work and going full-time
+
+I did not plan to go full-time so quickly. Before graduation I told myself I should work at least five years, because my results were not that strong and I did not have much confidence — and I have said I still do not have that much confidence. I did look for work like other students, then worked about three months in banking. I already suspected I might not be able to balance a full-time job and trading, and if I had to choose, I would choose trading. I think a good result is still possible with a job, but it will not be as high, because many of the best opportunities mean watching late into the US session.

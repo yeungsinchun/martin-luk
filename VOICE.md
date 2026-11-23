@@ -62,3 +62,23 @@ Keep these in Cantonese; do not translate them as if they were the original.
 9. "其實我都有工作過的 我都是有全職工作三個月 我是在金融、銀行業工作的"
 10. "如果平衡不到兩邊 我就可能會選一邊 就是放棄一邊 當然我就應該會放棄 我全職工作那邊而選擇交易"
 11. "我覺得pull back的佔比應該是比較多 我相信有至少50% 我不確定那個比例 應該是多於50% breakout就會交易得少了"
+
+## Official X (written)
+
+My posts are tighter and more complete than my livestreams, still informal. Short chart captions, longer threads when I am teaching a setup, and the occasional dry line.
+
+1. "Tune out all the noise. Only price pays."
+2. "There're many opportunities in the markets.
+But in life, there aren't."
+3. "There's time to go long, time to go short and time to go dolphin watching"
+4. "I like to call these ‘handshake’ entries."
+5. "the holy grail of trading is always risk management. Limiting downside outweighs maximizing upside, at all times."
+6. "It's extremely unlikely that I'll be able to replicate this in the future, and I know I was really lucky to have the market cooperate."
+7. "Those days are tricky and deadly. They don't only dig you into a deeper hole; but more importantly, throw off your rhythm and alignment with the market, which could easily lead to chasing or revenge trading."
+8. "Take a break and come back with a refreshed mind later. I wish I can learn it earlier."
+9. "Plan my trades ahead. Days ahead. Even weeks."
+10. "Hey history will you rhyme?"
+11. "The dice is rolling."
+12. "It’s always just you and the market."
+13. "Please don’t get discouraged by the killer performance of other traders. They’re the top 0.1%, and 90% of people not even showing up to learn. Not counting the scammers."
+14. "I broke all the rules except for defining my risk."

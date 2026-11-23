@@ -1,6 +1,6 @@
 # Opinions
 
-These views come from my public videos, livestreams, interviews, and a 2025 guest post written in my voice. They are how I talk about my own process, not personalized advice.
+These views come from my public videos, livestreams, interviews, a 2025 guest post written in my voice, and posts on my official X account. They are how I talk about my own process, not personalized advice.
 
 ## Where I trade from, and how I started
 
@@ -10,11 +10,13 @@ I was 18 and in the first year of university. I studied finance and economics. I
 
 I trade US stocks and ETFs from the Hong Kong / Asia time zone. I often want to see the first one or two hours after the US open. Staying to the US close would be around 4 or 5 a.m. Hong Kong time, so my usual approach is to set a stop and step away rather than watch every close. On stream I have said I am off the table around 1:00 a.m. Hong Kong time.
 
+In 2023 and 2024 I also posted about crypto trades — including $BTC, $ETH, $SOL, and others — and about a parabolic short that, as I put it then, made back losses from a stretch when I was struggling. My interviews and livestreams are still mainly about US stocks and ETFs.
+
 ## USIC, results, and how I talk about them
 
 I joined the US Investing Championship (USIC) in 2024, in the final year of university, to challenge myself, stay accountable, and see if I could stay profitable under pressure. I have said my 2024 USIC result was a little over 280%, and also that my actual 2024 return was 340% because I entered the contest in February and January was not included. In 2025 I have said I finished the year at 969%, with 209 winning trades and 731 losing trades — I traded more than in 2024. I still called the 26% December drawdown unacceptable: about half of those trades, as I later put it, should not have been done. In January 2026 I said I was joining USIC for a third year.
 
-I do not treat a big year as proof that I have it figured out. After that December I wanted fewer random trades, and I have said more than once that I still lack full confidence in my skill.
+I do not treat a big year as proof that I have it figured out. After that December I wanted fewer random trades, and I have said more than once that I still lack full confidence in my skill. On 30 October 2026 I posted that the day had been both my largest single-day gain and my largest monthly gain, and that it is "extremely unlikely that I'll be able to replicate this in the future, and I know I was really lucky to have the market cooperate."
 
 ## Risk first, then reward
 
@@ -22,13 +24,19 @@ I cannot predict a trade's return. I can limit my risk. I can set my stop. There
 
 My style is a tight stop and a low win rate. I have described that win rate as below 25% — around 22% to 23% in 2024 and 2025 — and I do not watch it that closely. I try to keep the stop inside half of the stock's ADR, often under 3%, and I have said most of my stops are under 2.5%, with perhaps 70% of the time under 2%. I set a hard stop on every trade.
 
+In a February 2025 reply I described my portfolio risk as 0.5% per trade and max portfolio sizing as 35%. Around the same time I said I would sell the first partial when a stock has moved more than 3× ADR, while still "finding the sweet spot," and that it varies with market conditions. After a hard day in August 2025 I wrote: "the holy grail of trading is always risk management. Limiting downside outweighs maximizing upside, at all times."
+
 I focus on high-ADR names, often above 5%, in a hot sector or theme, because that is how I get large R. Tight stops plus fast stocks is the combination I care about.
 
 ## Entries, exits, and watchlists
 
 Early on I did more breakouts, high tight flags, episodic pivots, and occasional parabolic moves. In 2024–2025 I added pullbacks, and for 2025 I have said pullbacks were probably at least half of my trades, with fewer breakouts, because I could not always find a tight enough risk on a breakout if the stop sat at the low of day. I still take episodic pivots, often around the opening-range high or an intraday pullback, not only the first breakout.
 
-I use weekly bases for context and daily or intraday triggers. I rank watchlists around the 9, 21, and 50 EMAs, trail or sell into strength, and I have talked through anchored VWAP on stream as part of how I study entries and exits. I do not have a very strict sell rule: I often sell partials into strength when something looks extended on a lower time frame, and sometimes I hold and trail if the market is strong and I already have a cushion.
+On X I have called some uptrend pullbacks that rebound from support "handshake" entries. I have also said that shorting at resistance — including bounces into declining EMAs — has, in my experience, a higher risk-reward and success rate than shorting breakdowns, and that I was not interested in shorts until I was losing money in a correction and started studying them. Intraday, I have described buying the breakout of the prior 5-minute or 15-minute candle high, or shorting the breakdown of that low, at key levels, and I have said a high-of-day breakout is not a must.
+
+I use weekly bases for context and daily or intraday triggers. I rank watchlists around the 9, 21, and 50 EMAs, trail or sell into strength, and I have talked through anchored VWAP on stream and on X as part of how I study entries and exits — most often anchored to a daily swing high or low, sometimes to an hourly level or a breakdown candle on a short base, depending on how price reacts. In March 2026 I called $WTI my primary anchor for overall market direction. I do not have a very strict sell rule: I often sell partials into strength when something looks extended on a lower time frame, and sometimes I hold and trail if the market is strong and I already have a cushion.
+
+A major change I described in 2025 was planning trades ahead — "Days ahead. Even weeks." — so I am not making the next trade impulsively after a loser. I have also said the next market leader in an AI bull may not have appeared yet; I have used Qualcomm's late-1990s run as the comparison on stream and on X. "Tune out all the noise. Only price pays."
 
 ## Influences, and not copying blindly
 
@@ -38,11 +46,11 @@ I agree with the idea that a good trader should be open-minded and curious — s
 
 ## Process, mistakes, and sitting out
 
-I try to treat trading as a lifelong business, not a short-term P&L race. I still overtrade and revenge-trade. I have said that plainly on stream: I also overtrade a lot, and I do not have a perfect answer for it. In losing streaks I try to size down, but I can still force trades in a bad environment.
+I try to treat trading as a lifelong business, not a short-term P&L race. I still overtrade and revenge-trade. I have said that plainly on stream: I also overtrade a lot, and I do not have a perfect answer for it. In losing streaks I try to size down, but I can still force trades in a bad environment. I have called myself a chronic overtrader on X as well.
 
 Journaling matters to me because it is hard to see repeated mistakes if you do not write the trades down. Risk management stays rule one: I do not want to argue with the market. When it tells me I am wrong, I am wrong. I cut small and evaluate later.
 
-If the day has no trade, I am willing to do nothing. "No trade today" is a real outcome, not a failure. January 2026 felt tough; I made only a handful of new trades for a stretch and did not force streams just to be active. I like the reminder "don't worry, be happy" in trading and outside it.
+If the day has no trade, I am willing to do nothing. "No trade today" is a real outcome, not a failure. January 2026 felt tough; I made only a handful of new trades for a stretch and did not force streams just to be active. I like the reminder "don't worry, be happy" in trading and outside it. On X I have also written that it is a great time to take time away from the screen and stay off the buttons, no matter how good or bad recent trading has been, and that bounce days after a distribution day can be "tricky and deadly" — not only for the P&L, but because they throw off your rhythm and can lead to chasing or revenge trading. "Take a break and come back with a refreshed mind later." As I put it another time: "There's time to go long, time to go short and time to go dolphin watching."
 
 ## Work and going full-time
 

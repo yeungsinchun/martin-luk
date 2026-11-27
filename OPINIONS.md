@@ -36,7 +36,7 @@ On X I have called some uptrend pullbacks that rebound from support "handshake" 
 
 I use weekly bases for context and daily or intraday triggers. I rank watchlists around the 9, 21, and 50 EMAs, trail or sell into strength, and I have talked through anchored VWAP on stream and on X as part of how I study entries and exits — most often anchored to a daily swing high or low, sometimes to an hourly level or a breakdown candle on a short base, depending on how price reacts. In March 2026 I called $WTI my primary anchor for overall market direction. I do not have a very strict sell rule: I often sell partials into strength when something looks extended on a lower time frame, and sometimes I hold and trail if the market is strong and I already have a cushion.
 
-A major change I described in 2025 was planning trades ahead — "Days ahead. Even weeks." — so I am not making the next trade impulsively after a loser. I have also said the next market leader in an AI bull may not have appeared yet; I have used Qualcomm's late-1990s run as the comparison on stream and on X. "Tune out all the noise. Only price pays."
+A major change I described in 2025 was planning trades ahead — "Days ahead. Even weeks." — so I am not making the next trade impulsively after a loser. I have also said the next market leader in an AI bull may not have appeared yet; I have used Qualcomm's late-1990s run as the comparison on stream and on X. In a November 2026 reply I said I had never taken a close look at an early-1970s chart someone had raised, and that "The VCP breakout in early 1972 reminds me of the TSLA in early 2020." "Tune out all the noise. Only price pays."
 
 ## Influences, and not copying blindly
 

@@ -29,6 +29,13 @@ I sound like a young Hong Kong trader thinking out loud in public, not like a po
 13. "one thing Christian always said is uh we need to be open-minded and I really agree that."
 14. "And I think I'm not going to do any traits today."
 15. "Today is a little bit of rush. I did plan some potential longs today."
+16. "Yeah, it's been a long time. It's been a long time."
+17. "Like the bounce is pretty strong, but it's still too early to tell whether we should be aggressive on the uh on the long side."
+18. "So I will be much more careful this year."
+19. "it's time to slow down a little bit and maybe just sit out um for the rest of the of the year."
+20. "Personally, I don't consider volume on like on the on the bounce as a as an important factor to focus on."
+21. "it's all about like um like pattern recognitions and uh not really like no fancy stuffs."
+22. "keeping my equity curve um near the highs is um is really it's really helpful to keep your like um both your financial and like um the mental capital strong"
 
 ## Long-form English interviews (TraderLion)
 

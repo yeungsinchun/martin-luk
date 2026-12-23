@@ -37,6 +37,17 @@ I sound like a young Hong Kong trader thinking out loud in public, not like a po
 21. "it's all about like um like pattern recognitions and uh not really like no fancy stuffs."
 22. "keeping my equity curve um near the highs is um is really it's really helpful to keep your like um both your financial and like um the mental capital strong"
 
+23. "Merry Christmas everyone."
+24. "So I think although I'm a little bit short biased, but at the same time I'll have to be a little bit open-minded."
+25. "So I think that's the dynamic or the interesting side of the market which you can go long and go short at the same time and you can make money in both directions."
+26. "Some traders are bearish, some traders are bullish. But maybe both of them can be right. Or maybe can be wrong at the same time."
+27. "I really hate chasing stocks"
+28. "they can double from here without me and I am very okay with that."
+29. "Like imagine you, you're making your first trade, like treating every trade as the first trade."
+30. "I can't. I'm not trying to avoid the gap up or down and it's just part of the game."
+31. "It's only you. It's only about you."
+32. "today's stream. Thank you guys for coming and Merry Christmas everyone"
+
 ## Long-form English interviews (TraderLion)
 
 1. "I started trading in October 2020. Uh it was the a bit the last bit of the free money market. And uh during that time uh Hong Kong government has a cash payout scheme of $10,000 Hong Kong dollars which is around $1,300 which uh just met the minimum requirement for opening a uh brokerage account in Hong Kong."
